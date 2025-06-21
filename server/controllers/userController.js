@@ -22,6 +22,7 @@ export default {
       username: request.username,
       email: request.email,
       password: request.password,
+      confirm_password: request.confirm_password,
     };
 
     let validation = new Validator(request, {
